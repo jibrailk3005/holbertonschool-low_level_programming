@@ -4,10 +4,10 @@
 #include <stddef.h>
 
 /**
- * struct hash_node_s - Node of a hash table
- * @key: The key, string
- * @value: The value corresponding to a key
- * @next: Pointer to the next node
+ * struct hash_node_s - node of a hash table
+ * @key: key
+ * @value: value associated with the key
+ * @next: next node in the list
  */
 typedef struct hash_node_s
 {
@@ -17,9 +17,9 @@ typedef struct hash_node_s
 } hash_node_t;
 
 /**
- * struct hash_table_s - Hash table data structure
- * @size: Size of the array
- * @array: Array of pointers to linked-list nodes
+ * struct hash_table_s - hash table
+ * @size: size of the array
+ * @array: array of pointers to nodes
  */
 typedef struct hash_table_s
 {
